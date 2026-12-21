@@ -50,7 +50,7 @@ require("lazy").setup({
 
     -- fuzzy finder
 	{
-		'nvim-telescope/telescope.nvim', tag = '0.1.6',
+		'nvim-telescope/telescope.nvim', version = '*',
 		dependencies = { 'nvim-lua/plenary.nvim' }
 	},
 
@@ -207,6 +207,12 @@ require("lazy").setup({
             vim.g.mkdp_echo_preview_url = 1
         end,
         ft = { "markdown" },
+    },
+
+    -- diffview for review mr
+    {
+        "sindrets/diffview.nvim",
+        dependencies = { "nvim-tree/nvim-web-devicons" }
     },
 })
 

@@ -17,3 +17,5 @@ vim.opt.incsearch = true
 vim.opt.scrolloff = 8
 
 vim.opt.colorcolumn = "80"
+
+vim.opt.clipboard = "unnamedplus"
